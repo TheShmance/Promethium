@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "122af9ecdbe29d19",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1bfe7e80febe014",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a3f016dd5f9de73",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Promethium.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "The Promethium"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "19f207dd7a3e53d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a7a8c6520be1602",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c4c470aafc38776",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "fcd5d5b91b63d81a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fc2f846ac2d81436",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7c5d32cbba2876ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "c3269af0ccdcadab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9fb6cfbaaa8f478f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1b1e1ec10b70ce23",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "The Promethium.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from The Promethium"
+            }
+          },
+          {
+            "id": "9b9fd6ac1ae5da15",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f65f8d1116ec7c9e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bf9051aa84a20ac5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "The Promethium.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of The Promethium"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": true,
+      "daily-notes:Open today's daily note": true,
+      "templates:Insert template": true,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": true,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2a3f016dd5f9de73",
+  "lastOpenFiles": [
+    "Samari.md",
+    "The Promethium.md",
+    "Neodyme.md",
+    "Main/Areas/Blue lake.md",
+    "test.md",
+    "Main/Areas/Living Sector.md",
+    "Main/Monsters/Quantum bug.md",
+    "Promethium-Main.md",
+    "Main/Monsters",
+    "Main/Characters",
+    "Main/Areas",
+    "Main",
+    "Characters-Main.md",
+    "Areas-Main.md",
+    "Main.md",
+    "2026-07-23.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Welcome.md",
+    "create a link.md"
+  ]
+}
